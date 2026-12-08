@@ -25,4 +25,4 @@ Offline grounded Campus FAQ assistant built on the Python 3 standard library (wi
 | [**VeriDesk**](https://github.com/usmanssait/veridesk) | Python, JavaScript, BM25 | Offline grounded Campus FAQ assistant with 10 `Doc/` files, PII redaction, refusal gating, and 45-question evaluation. |
 | [**BloodSampleAnalysis**](https://github.com/usmanssait/BloodSampleAnalysis) | Python, OpenCV, PyQt5 | Microscopic blood cell counter and morphological anomaly detector using a seven-stage OpenCV pipeline and PyQt5 desktop UI. |
 | [**ElninoPBLProject**](https://github.com/usmanssait/ElninoPBLProject) | TypeScript, Vite, PyTorch | Spatiotemporal CNN-LSTM Maharashtra Kharif crop-failure platform combining PyTorch modeling with a TypeScript web interface. |
-| [**ElNino_Kharif_Rice**](https://github.com/usmanssait/ElNino_Kharif_Rice) | Python | Python data analysis and regional rainfall/yield mapping across 28 Maharashtra districts. |
+
