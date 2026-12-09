@@ -8,7 +8,7 @@ Outside of ML, I build in 3D tools and game engines, take part in competitions, 
 
 [![Email](https://img.shields.io/badge/Email-usman.s.sait%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:usman.s.sait@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Usman%20Sait-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/usman-sait-641336275)
-[![Portfolio](https://img.shields.io/badge/Portfolio-usmanssait.github.io-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://usmanssait.github.io/about.html)
+[![Portfolio](https://img.shields.io/badge/Portfolio-usmanssait.github.io-7C3AED?style=flat-square&logo=githubpages&logoColor=white)](https://usmanssait.github.io/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Datasets%20%26%20Models-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/UsmanSait/elnino-crop-failure-pbl)
 
 ---
@@ -20,7 +20,7 @@ Outside of ML, I build in 3D tools and game engines, take part in competitions, 
 | [**El Niño Kharif Crop Failure (`ElninoPBLProject`)**](https://github.com/usmanssait/ElninoPBLProject) | Geospatial Deep Learning & GIS | `PyTorch` `React 19` `TypeScript` `Vite` `Sentinel-2` | Spatiotemporal CNN–LSTM predicting Kharif crop failure across 36 Maharashtra districts (6 crops) using 8-band Sentinel-2 imagery, IMD rainfall & NOAA ONI with LOSO validation. [Live Dashboard](https://usmanssait.github.io/ElninoPBLProject/) · [Hugging Face Hub](https://huggingface.co/datasets/UsmanSait/elnino-crop-failure-pbl) |
 | [**Blood Sample Analysis (`BloodSampleAnalysis`)**](https://github.com/usmanssait/BloodSampleAnalysis) | Computer Vision & Desktop App | `Python` `OpenCV` `PyQt5` `Scikit-image` | Offline 7-stage CV pipeline with Marker-Controlled Watershed to separate overlapping RBCs (rouleaux), classify RBCs/WBCs/Platelets, flag morphological anomalies, and export CSV/plots via GUI & CLI. [Live Site](https://usmanssait.github.io/BloodSampleAnalysis/) |
 | [**SMARTSTREET TY (`smartstreet_ty`)**](https://github.com/usmanssait/smartstreet_ty) | Embedded Systems & IoT | `C++` `ESP32` `I²C` `INA219` `Wi-Fi Web App` | Adaptive ESP32 street-lighting & traffic prototype with 5 IR zones, directional look-ahead lighting, vehicle speed/count tracking, flame hazard alert, lamp-fault self-test, dual LCD/OLED displays & captive-portal dashboard. [Repository](https://github.com/usmanssait/smartstreet_ty) |
-| [**VeriDesk (`veridesk`)**](https://github.com/usmanssait/veridesk) | Information Retrieval & Guardrails | `Python` `JavaScript` `BM25` | Zero-dependency offline Campus FAQ assistant over 10 AI-DS handbooks with pre-retrieval PII redaction, refusal gating (`>= 0.60`), `Lx-Ly` verbatim citations, and human approval queue (**44/45 — 97.8%** eval). [Live App](https://usmanssait.github.io/) · [Eval Report](https://github.com/usmanssait/veridesk/blob/main/eval/evaluation_results.md) |
+| [**VeriDesk (`veridesk`)**](https://github.com/usmanssait/veridesk) | Information Retrieval & Guardrails | `Python` `JavaScript` `BM25` | Zero-dependency offline Campus FAQ assistant over 10 AI-DS handbooks with pre-retrieval PII redaction, refusal gating (`>= 0.60`), `Lx-Ly` verbatim citations, and human approval queue (**44/45 — 97.8%** eval). [Live App](https://usmanssait.github.io/veridesk/) · [Eval Report](https://github.com/usmanssait/veridesk/blob/main/eval/evaluation_results.md) |
 | **TML Extractor** *(Freelance)* | Industrial OCR & CAD Verification | `Python` `Document Processing` `CAD` | Contributed to an application that extracts handwritten refinery and pipeline wear (TML) readings into structured digital records verified against CAD drawings and reference data. |
 | **3D Art & Blender Animation** | 3D Modelling & Visuals | `Blender` `Unreal Engine` `Unity` `CAD` | Personal 3D art, animation, and renders built in Blender. [Watch Showcase](https://drive.google.com/drive/folders/1V8hxVfbzR6caUi6Pt154PMbujxA3l230?usp=sharing) |
 
@@ -79,4 +79,4 @@ Outside of ML, I build in 3D tools and game engines, take part in competitions, 
 
 ---
 
-*See more on my [About Page](https://usmanssait.github.io/about.html) and [Projects Page](https://usmanssait.github.io/projects.html).*
+*See more on my [About Page](https://usmanssait.github.io/) and [Projects Page](https://usmanssait.github.io/projects.html).*
