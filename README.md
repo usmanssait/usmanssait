@@ -11,7 +11,7 @@ I build practical, end-to-end systems across **machine learning**, **computer vi
 
 ---
 
-## Featured Projects
+## Featured Projects & Experience
 
 | Project | Domain | Stack | Highlights & Links |
 | :--- | :--- | :--- | :--- |
