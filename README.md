@@ -1,5 +1,7 @@
 # Usman Suhail Sait
 
+https://usmanssait.github.io/
+
 **AI · Machine Learning · Data Science — Mumbai, Maharashtra**
 
 Third-year B.Tech student in Artificial Intelligence and Data Science at **K. J. Somaiya Institute of Technology (University of Mumbai)**. I work on machine learning, computer vision, data processing, embedded IoT, and applications that run locally.
